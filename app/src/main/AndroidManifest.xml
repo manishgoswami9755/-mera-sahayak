@@ -1,5 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.CALL_PHONE" />
+    <uses-permission android:name="android.permission.READ_CONTACTS" />
+
     <application
         android:label="मेरा सहायक"
         android:theme="@android:style/Theme.Material.Light.NoActionBar">
@@ -13,5 +17,3 @@
         </activity>
     </application>
 </manifest>
-<uses-permission android:name="android.permission.CALL_PHONE" />
-<uses-permission android:name="android.permission.READ_CONTACTS" />
